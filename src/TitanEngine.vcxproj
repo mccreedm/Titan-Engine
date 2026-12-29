@@ -1,0 +1,463 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{3167A812-5D2C-4EE9-ACFD-F0E959384755}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>spinnycube</RootNamespace>
+    <ProjectName>TitanEngine</ProjectName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <IncludePath>$(SolutionDir)include;$(SolutionDir)extern\glfw-2.7.6\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)lib;$(LibraryPath)</LibraryPath>
+    <TargetName>$(ProjectName)_Debug</TargetName>
+    <OutDir>$(ProjectDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <GenerateManifest>false</GenerateManifest>
+    <EnableManagedIncrementalBuild>true</EnableManagedIncrementalBuild>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <IncludePath>$(SolutionDir)include;$(SolutionDir)extern\glfw-2.7.6\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)lib;$(LibraryPath)</LibraryPath>
+    <OutDir>$(SolutionDir)bin\</OutDir>
+    <IntDir>$(ProjectName)_$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level4</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions); WINDOWS_TARGET_PLATFORM="$(TargetPlatformVersion)"; MEMORY_LOGS_DIR=R"($(SolutionDir))";</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(SolutionDir)dist\Math\include;$(SolutionDir)dist\SB6\include;$(SolutionDir)dist\GLFW\include;$(SolutionDir)dist\File\include;$(SolutionDir)dist\AzulCore\include</AdditionalIncludeDirectories>
+      <ProgramDataBaseFileName>$(IntDir)vc$(PlatformToolsetVersion).pdb</ProgramDataBaseFileName>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <StringPooling>false</StringPooling>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <SDLCheck>
+      </SDLCheck>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <EnableParallelCodeGeneration>false</EnableParallelCodeGeneration>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <OpenMPSupport>false</OpenMPSupport>
+      <UseUnicodeForAssemblerListing>false</UseUnicodeForAssemblerListing>
+      <DisableSpecificWarnings>
+      </DisableSpecificWarnings>
+      <ForcedIncludeFiles>"$(SolutionDir)src\MemTracker\Framework.h"</ForcedIncludeFiles>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreAllDefaultLibraries>
+      </IgnoreAllDefaultLibraries>
+      <IgnoreSpecificDefaultLibraries>MSVCRTD.lib</IgnoreSpecificDefaultLibraries>
+      <ShowProgress>NotSet</ShowProgress>
+      <LinkStatus>
+      </LinkStatus>
+      <TreatLinkerWarningAsErrors>true</TreatLinkerWarningAsErrors>
+      <AdditionalDependencies>xmllite.lib;shlwapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Camera\CamChecker.cpp" />
+    <ClCompile Include="TitanEngine Files\Asset Managers\Camera\CameraManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Asset Managers\Camera\GodCamController.cpp" />
+    <ClCompile Include="TitanEngine Files\Asset Managers\Images\ImageManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Asset Managers\Model\ModelManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Asset Managers\Shaders\ShaderManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Asset Managers\Textures\TextureManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Asset Managers\Time\FreezeFrame\FreezeTime.cpp" />
+    <ClCompile Include="TitanEngine Files\Asset Managers\Time\TimeManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Audio Library\Audio.cpp" />
+    <ClCompile Include="TitanEngine Files\Audio Library\AudioManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Audio Library\Music.cpp" />
+    <ClCompile Include="TitanEngine Files\Audio Library\SoundEffect.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Collidable.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\CollidableGroup.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\CollisionManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeAABB.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBSphere.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeOBB.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionDeregistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionRegistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionTestPairCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionTestSelfCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionTestTerrainCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandAABB.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandBSphere.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandOBB.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\Colors.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\Visualizer.cpp" />
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\VisualizerPool.cpp" />
+    <ClCompile Include="TitanEngine Files\DebugTools\ScreenLog.cpp" />
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllModels.cpp" />
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllResources.cpp" />
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllShaders.cpp" />
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllSprites.cpp" />
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllTextures.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Alarmable\Alarmable.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Alarmable\AlarmableManager.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Alarmable\Commands\AlarmDeregistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Alarmable\Commands\AlarmRegistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Drawable\Commands\DrawDeregistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Drawable\Commands\DrawRegistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Drawable\Drawable.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Drawable\DrawableManager.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\GameObject.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Commands\InputDeregistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Commands\InputRegistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Inputable.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Managers\KeyboardEventManager.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Managers\SingleKeyEventManager.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Lifecycle\GameObjectEntryCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Lifecycle\GameObjectExitCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Updatable\Commands\UpdateDeregistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Updatable\Commands\UpdateRegistrationCommand.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Updatable\Updatable.cpp" />
+    <ClCompile Include="TitanEngine Files\GameObject\Updatable\UpdatableManager.cpp" />
+    <ClCompile Include="TitanEngine Files\GameStartEnd\GameEnd.cpp" />
+    <ClCompile Include="TitanEngine Files\GameStartEnd\GameInitialize.cpp" />
+    <ClCompile Include="TitanEngine Files\main.cpp" />
+    <ClCompile Include="TitanEngine Files\Math\PWMathTools.cpp" />
+    <ClCompile Include="TitanEngine Files\Scene\Commands\SceneRegistrationBroker.cpp" />
+    <ClCompile Include="TitanEngine Files\Scene\Scene.cpp" />
+    <ClCompile Include="TitanEngine Files\Scene\SceneAttorney.cpp" />
+    <ClCompile Include="TitanEngine Files\Scene\SceneChangeNullStrategy.cpp" />
+    <ClCompile Include="TitanEngine Files\Scene\SceneChangeStrategy.cpp" />
+    <ClCompile Include="TitanEngine Files\Scene\SceneManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Sprites\SpriteFont\SpriteFont.cpp" />
+    <ClCompile Include="TitanEngine Files\Sprites\SpriteFont\SpriteFontManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Sprites\SpriteString\SpriteString.cpp" />
+    <ClCompile Include="TitanEngine Files\Sprites\TitanSprite.cpp" />
+    <ClCompile Include="TitanEngine Files\TerrainClass\RectArea\TerrainRectangleArea.cpp" />
+    <ClCompile Include="TitanEngine Files\TerrainClass\RectArea\TRAIterator.cpp" />
+    <ClCompile Include="TitanEngine Files\TerrainClass\TerrainClass.cpp" />
+    <ClCompile Include="TitanEngine Files\TerrainClass\TerrainObjectManager.cpp" />
+    <ClCompile Include="TitanEngine Files\Titan.cpp" />
+    <ClCompile Include="User Code\CodeDemoScene\Enemy.cpp" />
+    <ClCompile Include="User Code\CodeDemoScene\Frigate.cpp" />
+    <ClCompile Include="User Code\CodeDemoScene\House.cpp" />
+    <ClCompile Include="User Code\CodeDemoScene\SceneDemo.cpp" />
+    <ClCompile Include="User Code\CodeDemoScene\SceneSwitch.cpp" />
+    <ClCompile Include="User Code\CodeDemoScene\WorldPlane.cpp" />
+    <ClCompile Include="User Code\DemoGame\AudioDemoScene.cpp" />
+    <ClCompile Include="User Code\DemoGame\BattleFloor.cpp" />
+    <ClCompile Include="User Code\DemoGame\Bullet\Bullet.cpp" />
+    <ClCompile Include="User Code\DemoGame\Bullet\BulletPool.cpp" />
+    <ClCompile Include="User Code\DemoGame\Crusher.cpp" />
+    <ClCompile Include="User Code\DemoGame\Cube.cpp" />
+    <ClCompile Include="User Code\DemoGame\DemoGame.cpp" />
+    <ClCompile Include="User Code\DemoGame\Diamond\Diamond.cpp" />
+    <ClCompile Include="User Code\DemoGame\HUD\HUD.cpp" />
+    <ClCompile Include="User Code\DemoGame\IceBlock.cpp" />
+    <ClCompile Include="User Code\DemoGame\Level2OG.cpp" />
+    <ClCompile Include="User Code\DemoGame\LifeBeacon.cpp" />
+    <ClCompile Include="User Code\DemoGame\PowerUp\ElectricPowerUp.cpp" />
+    <ClCompile Include="User Code\DemoGame\PowerUp\FirePowerUp.cpp" />
+    <ClCompile Include="User Code\DemoGame\PowerUp\PowerUpBase.cpp" />
+    <ClCompile Include="User Code\DemoGame\SkullEnemy\SkullEnemy.cpp" />
+    <ClCompile Include="User Code\DemoGame\SkullEnemy\SkullManager.cpp" />
+    <ClCompile Include="User Code\DemoGame\SwapScene.cpp" />
+    <ClCompile Include="User Code\DemoGame\Tank.cpp" />
+    <ClCompile Include="User Code\DemoGame\Terrain\GrassTerrain.cpp" />
+    <ClCompile Include="User Code\DemoGame\Terrain\IceTerrain.cpp" />
+    <ClCompile Include="User Code\DemoGame\Terrain\LavaTerrain.cpp" />
+    <ClCompile Include="User Code\DemoGame\Terrain\NormalTerrain.cpp" />
+    <ClCompile Include="User Code\DemoGame\Terrain\Terrain.cpp" />
+    <ClCompile Include="User Code\DemoGame\UFO.cpp" />
+    <ClCompile Include="User Code\DemoGame\Week3DemoScene.cpp" />
+    <ClCompile Include="User Code\Level1\DogEnemy.cpp" />
+    <ClCompile Include="User Code\Level1\EndHUD.cpp" />
+    <ClCompile Include="User Code\Level1\EndScreen.cpp" />
+    <ClCompile Include="User Code\Level1\EnemyManager.cpp" />
+    <ClCompile Include="User Code\Level1\Level1.cpp" />
+    <ClCompile Include="User Code\Level1\Level2.cpp" />
+    <ClCompile Include="User Code\Level1\SplashHud.cpp" />
+    <ClCompile Include="User Code\Level1\SplashScreen.cpp" />
+    <ClCompile Include="User Code\Level1\WinScreen.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\dist\AzulCore\include\AzulCore.h" />
+    <ClInclude Include="..\dist\AzulCore\include\AzulFileHdr.h" />
+    <ClInclude Include="..\dist\AzulCore\include\AzulHelper.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Camera.h" />
+    <ClInclude Include="..\dist\AzulCore\include\DebugOut.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Engine.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GpuVertTypes.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorByPosition.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorNoTexture.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorNoTextureLight.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_Sprite.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_SpriteBox.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_TextureFlat.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_TextureLight.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_WireframeAutoColor.h" />
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_WireframeConstantColor.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Image.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Keyboard.h" />
+    <ClInclude Include="..\dist\AzulCore\include\LibrarySetup.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Model.h" />
+    <ClInclude Include="..\dist\AzulCore\include\ModelTools.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Mouse.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Rect.h" />
+    <ClInclude Include="..\dist\AzulCore\include\ShaderObject.h" />
+    <ClInclude Include="..\dist\AzulCore\include\Texture.h" />
+    <ClInclude Include="..\dist\AzulCore\include\TextureTGA.h" />
+    <ClInclude Include="..\dist\File\include\File.h" />
+    <ClInclude Include="..\dist\GLFW\include\GL\glfw.h" />
+    <ClInclude Include="..\dist\Math\include\Align16.h" />
+    <ClInclude Include="..\dist\Math\include\Constants.h" />
+    <ClInclude Include="..\dist\Math\include\Enum.h" />
+    <ClInclude Include="..\dist\Math\include\MathApp.h" />
+    <ClInclude Include="..\dist\Math\include\MathEngine.h" />
+    <ClInclude Include="..\dist\Math\include\Matrix.h" />
+    <ClInclude Include="..\dist\Math\include\Quat.h" />
+    <ClInclude Include="..\dist\Math\include\QuatApp.h" />
+    <ClInclude Include="..\dist\Math\include\Util.h" />
+    <ClInclude Include="..\dist\Math\include\Vect.h" />
+    <ClInclude Include="..\dist\Math\include\VectApp.h" />
+    <ClInclude Include="..\dist\SB6\include\arcball.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\gl3w.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\glcorearb.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\glext.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\glxext.h" />
+    <ClInclude Include="..\dist\SB6\include\GL\wglext.h" />
+    <ClInclude Include="..\dist\SB6\include\object.h" />
+    <ClInclude Include="..\dist\SB6\include\sb6.h" />
+    <ClInclude Include="..\dist\SB6\include\sb6ext.h" />
+    <ClInclude Include="..\dist\SB6\include\sb6ktx.h" />
+    <ClInclude Include="..\dist\SB6\include\sb6mfile.h" />
+    <ClInclude Include="..\dist\SB6\include\shader.h" />
+    <ClInclude Include="..\dist\SB6\include\vmath.h" />
+    <ClInclude Include="MemTracker\Framework.h" />
+    <ClInclude Include="MemTracker\ProjectSettings.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Camera\CamChecker.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Camera\CameraManager.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Camera\GodCamController.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Images\ImageManager.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Model\ModelManager.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Shaders\ShaderManager.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Textures\TextureManager.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Time\FreezeFrame\FreezeTime.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Time\TimeAttorney.h" />
+    <ClInclude Include="TitanEngine Files\Asset Managers\Time\TimeManager.h" />
+    <ClInclude Include="TitanEngine Files\Audio Library\Audio.h" />
+    <ClInclude Include="TitanEngine Files\Audio Library\AudioAttorney.h" />
+    <ClInclude Include="TitanEngine Files\Audio Library\AudioManager.h" />
+    <ClInclude Include="TitanEngine Files\Audio Library\miniaudio.h" />
+    <ClInclude Include="TitanEngine Files\Audio Library\Music.h" />
+    <ClInclude Include="TitanEngine Files\Audio Library\SoundEffect.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Collidable.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollidableAttorney.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollidableGroup.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollisionDispatch.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollisionDispatchBase.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollisionManager.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolume.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeAABB.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBoundingBoxBase.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBSphere.h" />
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeOBB.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionDeregistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionRegistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionTestCommandBase.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionTestPairCommand.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionTestSelfCommand.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionTestTerrainCommand.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerBaseCommand.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandAABB.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandBSphere.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandOBB.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\Colors.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\Visualizer.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\VisualizerAttorney.h" />
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\VisualizerPool.h" />
+    <ClInclude Include="TitanEngine Files\DebugTools\ScreenLog.h" />
+    <ClInclude Include="TitanEngine Files\DebugTools\ScreenLogAttorney.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\AlarmTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\AudioTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\CollisionTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\ColorsTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\DemoTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\GOLifeCycleTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\ImagesAndSpritesTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\InputKeyboardTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\MainEngineTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\SceneTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\ShaderModelTextureTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\StartHere.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\TimeTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\UpdatableDrawableTutorial.h" />
+    <ClInclude Include="TitanEngine Files\Documentation\VisualizerTutorial.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\Alarmable.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\AlarmableAttorney.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\AlarmableManager.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\Commands\AlarmDeregistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\Commands\AlarmRegistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\Commands\DrawDeregistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\Commands\DrawRegistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\Drawable.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\DrawableAttorney.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\DrawableManager.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\GameObject.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\GameObjectAttorney.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Commands\InputDeregistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Commands\InputRegistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Inputable.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\InputableAttorney.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\KeyEvents.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Managers\KeyboardEventManager.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Managers\SingleKeyEventManager.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Lifecycle\GameObjectEntryCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Lifecycle\GameObjectExitCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\RegistrationState.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\Commands\UpdateDeregistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\Commands\UpdateRegistrationCommand.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\Updatable.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\UpdatableAttorney.h" />
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\UpdatableManager.h" />
+    <ClInclude Include="TitanEngine Files\Math\PWMathTools.h" />
+    <ClInclude Include="TitanEngine Files\Scene\Commands\CommandBase.h" />
+    <ClInclude Include="TitanEngine Files\Scene\Commands\SceneRegistrationBroker.h" />
+    <ClInclude Include="TitanEngine Files\Scene\Scene.h" />
+    <ClInclude Include="TitanEngine Files\Scene\SceneAttorney.h" />
+    <ClInclude Include="TitanEngine Files\Scene\SceneChangeBase.h" />
+    <ClInclude Include="TitanEngine Files\Scene\SceneChangeNullStrategy.h" />
+    <ClInclude Include="TitanEngine Files\Scene\SceneChangeStrategy.h" />
+    <ClInclude Include="TitanEngine Files\Scene\SceneManager.h" />
+    <ClInclude Include="TitanEngine Files\Scene\SceneManagerAttorney.h" />
+    <ClInclude Include="TitanEngine Files\Scene\SceneNull.h" />
+    <ClInclude Include="TitanEngine Files\Sprites\SpriteFont\SpriteFont.h" />
+    <ClInclude Include="TitanEngine Files\Sprites\SpriteFont\SpriteFontManager.h" />
+    <ClInclude Include="TitanEngine Files\Sprites\SpriteString\SpriteString.h" />
+    <ClInclude Include="TitanEngine Files\Sprites\TitanSprite.h" />
+    <ClInclude Include="TitanEngine Files\TerrainClass\RectArea\TerrainRectangleArea.h" />
+    <ClInclude Include="TitanEngine Files\TerrainClass\RectArea\TRAIterator.h" />
+    <ClInclude Include="TitanEngine Files\TerrainClass\TerrainClass.h" />
+    <ClInclude Include="TitanEngine Files\TerrainClass\TerrainObjectManager.h" />
+    <ClInclude Include="TitanEngine Files\Titan.h" />
+    <ClInclude Include="User Code\CodeDemoScene\Enemy.h" />
+    <ClInclude Include="User Code\CodeDemoScene\Frigate.h" />
+    <ClInclude Include="User Code\CodeDemoScene\House.h" />
+    <ClInclude Include="User Code\CodeDemoScene\SceneDemo.h" />
+    <ClInclude Include="User Code\CodeDemoScene\SceneSwitch.h" />
+    <ClInclude Include="User Code\CodeDemoScene\WorldPlane.h" />
+    <ClInclude Include="User Code\DemoGame\AudioDemoScene.h" />
+    <ClInclude Include="User Code\DemoGame\BattleFloor.h" />
+    <ClInclude Include="User Code\DemoGame\Bullet\Bullet.h" />
+    <ClInclude Include="User Code\DemoGame\Bullet\BulletPool.h" />
+    <ClInclude Include="User Code\DemoGame\Crusher.h" />
+    <ClInclude Include="User Code\DemoGame\Cube.h" />
+    <ClInclude Include="User Code\DemoGame\DemoGame.h" />
+    <ClInclude Include="User Code\DemoGame\Diamond\Diamond.h" />
+    <ClInclude Include="User Code\DemoGame\HUD\HUD.h" />
+    <ClInclude Include="User Code\DemoGame\IceBlock.h" />
+    <ClInclude Include="User Code\DemoGame\Level2OG.h" />
+    <ClInclude Include="User Code\DemoGame\LifeBeacon.h" />
+    <ClInclude Include="User Code\DemoGame\PowerUp\ElectricPowerUp.h" />
+    <ClInclude Include="User Code\DemoGame\PowerUp\FirePowerUp.h" />
+    <ClInclude Include="User Code\DemoGame\PowerUp\PowerUpBase.h" />
+    <ClInclude Include="User Code\DemoGame\SkullEnemy\SkullEnemy.h" />
+    <ClInclude Include="User Code\DemoGame\SkullEnemy\SkullManager.h" />
+    <ClInclude Include="User Code\DemoGame\SwapScene.h" />
+    <ClInclude Include="User Code\DemoGame\Tank.h" />
+    <ClInclude Include="User Code\DemoGame\Terrain\GrassTerrain.h" />
+    <ClInclude Include="User Code\DemoGame\Terrain\IceTerrain.h" />
+    <ClInclude Include="User Code\DemoGame\Terrain\LavaTerrain.h" />
+    <ClInclude Include="User Code\DemoGame\Terrain\NormalTerrain.h" />
+    <ClInclude Include="User Code\DemoGame\Terrain\Terrain.h" />
+    <ClInclude Include="User Code\DemoGame\UFO.h" />
+    <ClInclude Include="User Code\DemoGame\Week3DemoScene.h" />
+    <ClInclude Include="User Code\Level1\DogEnemy.h" />
+    <ClInclude Include="User Code\Level1\EndHUD.h" />
+    <ClInclude Include="User Code\Level1\EndScreen.h" />
+    <ClInclude Include="User Code\Level1\EnemyManager.h" />
+    <ClInclude Include="User Code\Level1\Level1.h" />
+    <ClInclude Include="User Code\Level1\Level2.h" />
+    <ClInclude Include="User Code\Level1\SplashHud.h" />
+    <ClInclude Include="User Code\Level1\SplashScreen.h" />
+    <ClInclude Include="User Code\Level1\WinScreen.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\dist\AzulCore\lib\AzulCore_Debug.lib" />
+    <Library Include="..\dist\File\lib\File_Debug.lib" />
+    <Library Include="..\dist\GLFW\lib\GLFW_Debug.lib" />
+    <Library Include="..\dist\Math\lib\MathEngine_Debug.lib" />
+    <Library Include="..\dist\SB6\lib\sb6_Debug.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="TitanEngine Files\Audio Library\AudioSystem.cd" />
+    <None Include="TitanEngine Files\Collision\CollisionClassDiagram.cd" />
+    <None Include="TitanEngine Files\Collision\CollisionVolume\AABBClassDiagram.cd" />
+    <None Include="TitanEngine Files\Collision\CollisionVolume\BSphereClassDiagram.cd" />
+    <None Include="TitanEngine Files\Collision\CollisionVolume\OBBClassDiagram.cd" />
+    <None Include="TitanEngine Files\GameObject\Alarmable\AlarmableClassDiagram.cd" />
+    <None Include="TitanEngine Files\GameObject\Drawable\DrawableClassDiagram.cd" />
+    <None Include="TitanEngine Files\GameObject\GameObjectClassDiagram.cd" />
+    <None Include="TitanEngine Files\GameObject\Inputable\InputableClassDiagram.cd" />
+    <None Include="TitanEngine Files\GameObject\Updatable\UpdatableClassDiagram.cd" />
+    <None Include="TitanEngine Files\Sprites\SpritesClassDiagram.cd" />
+    <None Include="TitanEngine Files\TerrainClass\TerrainClassDiagram.cd" />
+    <None Include="User Code\DemoGame\PowerUp\PowerUpClassDiagram.cd" />
+    <None Include="User Code\DemoGame\Terrain\TerrainClassDiagram.cd" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

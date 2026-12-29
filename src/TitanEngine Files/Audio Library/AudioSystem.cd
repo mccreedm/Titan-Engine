@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Audio">
+    <Position X="3.75" Y="1.75" Width="2" />
+    <NestedTypes>
+      <Enum Name="Audio::AUDIO_TYPE" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>TitanEngine Files\Audio Library\Audio.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Enum>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAAAEAQAABCAEIAAEAAAAAAEgEgAAgAEACAAA=</HashCode>
+      <FileName>TitanEngine Files\Audio Library\Audio.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AudioAttorney" Collapsed="true">
+    <Position X="0.5" Y="3" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Audio Library\AudioAttorney.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AudioManager">
+    <Position X="12.25" Y="0.75" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AKQAKAAAAAAAggIAAAAUAABAAAFAgEQQQgEgAECAAQM=</HashCode>
+      <FileName>TitanEngine Files\Audio Library\AudioManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SoundEffect">
+    <Position X="6.5" Y="7" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgAAACAAAAAAAAQAACAAAAAAAIkEgIEAAgAA=</HashCode>
+      <FileName>TitanEngine Files\Audio Library\SoundEffect.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Music">
+    <Position X="0.5" Y="6.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAACAIAAAAAAQAACAAAAAgAoEEoIAAAgAA=</HashCode>
+      <FileName>TitanEngine Files\Audio Library\Music.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

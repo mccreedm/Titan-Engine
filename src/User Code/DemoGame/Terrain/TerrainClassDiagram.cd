@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Terrain">
+    <Position X="5.5" Y="2" Width="3.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAQAAAAAgAAAAAAAAAAAAAAAACAAEAgSAAAAAA=</HashCode>
+      <FileName>User Code\DemoGame\Terrain\Terrain.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NormalTerrain">
+    <Position X="1.25" Y="6" Width="3.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABJAAAwAAAAAAAAAAAAAAAAAAAAAgAgAAAAA=</HashCode>
+      <FileName>User Code\DemoGame\Terrain\NormalTerrain.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GrassTerrain">
+    <Position X="9.5" Y="6" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABIAgAwAAAAAAAAAAAAAAAAEAAAAgAAAAAAA=</HashCode>
+      <FileName>User Code\DemoGame\Terrain\GrassTerrain.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="IceTerrain">
+    <Position X="5.25" Y="6" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABIAAAwAAAAAAAIAAAAAAAAQAAAAgAAAAAAA=</HashCode>
+      <FileName>User Code\DemoGame\Terrain\IceTerrain.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="LavaTerrain">
+    <Position X="14" Y="6" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABIAAAwIAAAAAAAAAAAAAAAAAAAAgAAAAAAE=</HashCode>
+      <FileName>User Code\DemoGame\Terrain\LavaTerrain.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Tank" Collapsed="true">
+    <Position X="7" Y="9.5" Width="4" />
+    <NestedTypes>
+      <Enum Name="Tank::Status" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>User Code\DemoGame\Tank.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Enum>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>JYQChAAAJIgAIgQCAAiACAAAIABEAAABhEAgAADEAAA=</HashCode>
+      <FileName>User Code\DemoGame\Tank.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

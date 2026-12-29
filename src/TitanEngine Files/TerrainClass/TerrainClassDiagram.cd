@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="TerrainClass">
+    <Position X="1.5" Y="1.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>IgIQCAAAAgAAAgABAAAEFBAAQAAAEgQQQBIlgQABCCA=</HashCode>
+      <FileName>TitanEngine Files\TerrainClass\TerrainClass.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TerrainObjectManager">
+    <Position X="5.25" Y="1.75" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AggAAEAAAAAAAIAAgAAAAABAAAEDAQAAQAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\TerrainClass\TerrainObjectManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TRAIterator">
+    <Position X="9.5" Y="1.75" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAhAAAAAAQAAAAQAAAAAAgEAQAABgAAAAAGA=</HashCode>
+      <FileName>TitanEngine Files\TerrainClass\RectArea\TRAIterator.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TerrainRectangleArea">
+    <Position X="13.25" Y="1.75" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAACAgAAAAAAAAAAAAASAABAAAAQAABgAAEAAGA=</HashCode>
+      <FileName>TitanEngine Files\TerrainClass\RectArea\TerrainRectangleArea.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

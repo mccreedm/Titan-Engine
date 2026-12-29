@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CollisionVolume">
+    <Position X="2" Y="3.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAACAIgAEAAAAAAAAAAgABgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolume.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionVolumeBSphere">
+    <Position X="6.5" Y="3.5" Width="3.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAACAAAAAAAAAIgAIAAAAAAACAAiABgAAAIAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBSphere.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PWMathTools">
+    <Position X="12.25" Y="3.25" Width="4.25" />
+    <TypeIdentifier>
+      <HashCode>ZAAMAAAAAAAABAIAACAEABAAAABAAQAQEEAgAgAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\PWMathTools.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

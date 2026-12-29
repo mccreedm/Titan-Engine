@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="NameAndType">
+  <Class Name="Updatable">
+    <Position X="6.5" Y="5" Width="4" />
+    <TypeIdentifier>
+      <HashCode>CEQAAAAAIEAAAAABAAAAAACAAAAAAQAEAFAgIAAAAAE=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Updatable\Updatable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UpdatableManager">
+    <Position X="2" Y="5" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAABAAAAAAEAAAAgABAAIAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Updatable\UpdatableManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UpdateDeregistrationCommand">
+    <Position X="2.25" Y="1.75" Width="3.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAAAQAAgAAACAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Updatable\Commands\UpdateDeregistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UpdateRegistrationCommand">
+    <Position X="6.5" Y="1.75" Width="3.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIQAAAAAACAAAAAAAAAAAAAgAABAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Updatable\Commands\UpdateRegistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UpdatableAttorney" Collapsed="true">
+    <Position X="2.75" Y="8" Width="2.5" />
+    <NestedTypes>
+      <Class Name="UpdatableAttorney::GameLoop" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>TitanEngine Files\GameObject\Updatable\UpdatableAttorney.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="UpdatableAttorney::Registration" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>TitanEngine Files\GameObject\Updatable\UpdatableAttorney.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Updatable\UpdatableAttorney.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CommandBase" Collapsed="true">
+    <Position X="5.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAQAAAAAAAAAAAgAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Scene\Commands\CommandBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

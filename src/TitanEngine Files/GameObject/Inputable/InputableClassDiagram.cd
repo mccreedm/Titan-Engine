@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="InputDeregistrationCommand">
+    <Position X="1" Y="3" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABIAAAQABgAAAAAAAAAAAAAAAAAgAAQAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Inputable\Commands\InputDeregistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="InputRegistrationCommand">
+    <Position X="4" Y="3" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAABQABAAAAQAAAAAAAAAAAAAgAAQAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Inputable\Commands\InputRegistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inputable">
+    <Position X="12.5" Y="1.75" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>CEAAAAABAAAQgAAECAgAAAKQBAAQBAAEAAAgAFBAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Inputable\Inputable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="InputableAttorney" Collapsed="true">
+    <Position X="9" Y="0.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Inputable\InputableAttorney.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KeyboardEventManager">
+    <Position X="6.75" Y="1.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAgEAAAAACQAAAAAAAAAAAAAAABAACAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Inputable\Managers\KeyboardEventManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SingleKeyEventManager">
+    <Position X="9.25" Y="1.75" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAGAAgABACAAQAAAAAAAAQAAABAIAAAAAgAAAkAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Inputable\Managers\SingleKeyEventManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CommandBase" Collapsed="true">
+    <Position X="3.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAQAAAAAAAAAAAgAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Scene\Commands\CommandBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="KeyEvents">
+    <Position X="7" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAABAABAAAAAAAAAAAgBAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Inputable\KeyEvents.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

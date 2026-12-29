@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CollisionVolumeBoundingBoxBase">
+    <Position X="5.25" Y="3.25" Width="4" />
+    <TypeIdentifier>
+      <HashCode>EACAEICQAAAQAACAAAEAAAAEEAAAIAEAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBoundingBoxBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionVolumeOBB">
+    <Position X="10.75" Y="3.5" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABAAAAIgAAAAAAAAAAAEgABgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolumeOBB.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PWMathTools">
+    <Position X="15" Y="3.25" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>ZAAMAAAAAAAABAIAACAEABAAAABAAQAQEEAgAgAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\PWMathTools.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionVolume">
+    <Position X="1" Y="4" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAACAIgAEAAAAAAAAAAgABgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolume.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

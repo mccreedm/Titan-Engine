@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CollisionManager">
+    <Position X="0.75" Y="0.75" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>gAAQAAAAA4AAQAAADAAAAAAAAAAAAgBAAAAgoACAAAQ=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Collidable">
+    <Position X="0.5" Y="5.5" Width="4.5" />
+    <NestedTypes>
+      <Enum Name="Collidable::VOLUME_TYPE" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>TitanEngine Files\Collision\Collidable.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Enum>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>KEAEAAIAIAABIQAAAAAAKCGAAgAAAQAAAGAwIAAAiAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\Collidable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollidableAttorney">
+    <Position X="0.5" Y="11.75" Width="3" />
+    <NestedTypes>
+      <Class Name="CollidableAttorney::Registration" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>TitanEngine Files\Collision\CollidableAttorney.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollidableAttorney.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionDispatchBase" Collapsed="true">
+    <Position X="8.5" Y="1.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAQAAAAAAAAAAAAAACAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionDispatchBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionDispatch&lt;C1, C2&gt;">
+    <Position X="8" Y="2.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAIAhAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionDispatch.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CommandBase" Collapsed="true">
+    <Position X="14.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAQAAAAAAAAAAAgAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Scene\Commands\CommandBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionDeregistrationCommand" Collapsed="true">
+    <Position X="16.5" Y="2" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAECAAAAAAQAAAgAAAAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\Commands\CollisionDeregistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionRegistrationCommand" Collapsed="true">
+    <Position X="12.5" Y="2" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAACAAAACAQAAAAAAAAAAAAAAAAAAAAgAAAgAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\Commands\CollisionRegistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionTestPairCommand">
+    <Position X="11" Y="4.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAAAAAQAAAAAAAAAAAwAEAAAIA=</HashCode>
+      <FileName>TitanEngine Files\Collision\Commands\CollisionTestPairCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionTestCommandBase" Collapsed="true">
+    <Position X="13.75" Y="3.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAgAAAAAgAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\Commands\CollisionTestCommandBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionTestSelfCommand">
+    <Position X="16.25" Y="4.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAAAAAAQAAAAAACAAAAAAAAAAAAAwAAAAAIA=</HashCode>
+      <FileName>TitanEngine Files\Collision\Commands\CollisionTestSelfCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionTestTerrainCommand">
+    <Position X="13.75" Y="4.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAAAAABAAQAAAAACAAAAAAAAAAAAAAgAAAAAIA=</HashCode>
+      <FileName>TitanEngine Files\Collision\Commands\CollisionTestTerrainCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollidableGroup">
+    <Position X="5.5" Y="5.5" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAEAAAAAAAAAAAAAQAAABgAJAAAAQAAgAACAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollidableGroup.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionVolume" Collapsed="true">
+    <Position X="10" Y="7.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAACAIgAEAAAAAAAAAAgABgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolume.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionVolumeBoundingBoxBase" Collapsed="true">
+    <Position X="9.5" Y="8.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>EACAEICQAAAQAACAAAEAAAAEEAAAIAEAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBoundingBoxBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionVolumeBSphere">
+    <Position X="15" Y="8.75" Width="3" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAACAAAAAAAAAIgAIAAAAAAACAAiABgAAAIAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBSphere.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionVolumeOBB">
+    <Position X="7.5" Y="10" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABAAAAIgAAAAAAAAAAAEgABgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolumeOBB.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CollisionVolumeAABB">
+    <Position X="10" Y="10" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAAAAAEAAAAAAIgAAAAAAAAAAAAgABhAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\CollisionVolumeAABB.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PWMathTools">
+    <Position X="5" Y="0.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>ZAAMAAAAAAAABAIAACAEABAAAABAAQAQEEAgAgAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Collision\CollisionVolume\PWMathTools.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

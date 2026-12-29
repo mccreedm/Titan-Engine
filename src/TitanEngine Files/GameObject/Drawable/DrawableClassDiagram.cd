@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Drawable">
+    <Position X="11" Y="2.5" Width="4.25" />
+    <TypeIdentifier>
+      <HashCode>CGACAAABIAgAAgAAAAAABACAAAAAAAAAgEAgIgAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Drawable\Drawable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DrawableAttorney" Collapsed="true">
+    <Position X="8" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Drawable\DrawableAttorney.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DrawableManager">
+    <Position X="7.25" Y="3.75" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>IAAAEAAAAAAAABEAAAAAAABAAAABAAAAAAAwAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Drawable\DrawableManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DrawDeregistrationCommand">
+    <Position X="1" Y="3.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAIAAAARAAAgAAAAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Drawable\Commands\DrawDeregistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DrawRegistrationCommand">
+    <Position X="3.5" Y="3.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAARAAAAAAAAAAAAAAAgAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Drawable\Commands\DrawRegistrationCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CommandBase" Collapsed="true">
+    <Position X="2.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAQAAAAAAAAAAAgAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Scene\Commands\CommandBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="GameObject">
+    <Position X="0.5" Y="3.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAQAAABAAAAAABAAAAAABAAAACAAAABIAgAIIAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\GameObject.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GameObjectAttorney" Collapsed="true">
+    <Position X="1" Y="1.25" Width="2.25" />
+    <NestedTypes>
+      <Class Name="GameObjectAttorney::Registration" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>TitanEngine Files\GameObject\GameObjectAttorney.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\GameObjectAttorney.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Alarmable" Collapsed="true">
+    <Position X="8.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAABABUAAAAABAAACAAABAAAAAAAABkAAAAAgA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Alarmable\Alarmable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Drawable" Collapsed="true">
+    <Position X="1" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CGACAAABIAgAAgAAAAAABACAAAAAAAAAgEAgIgAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Drawable\Drawable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Inputable" Collapsed="true">
+    <Position X="6.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CEAAAAABAAAQgAAECAgAAAKQBAAQBAAEAAAgAFBAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Inputable\Inputable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Updatable" Collapsed="true">
+    <Position X="4" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CEQAAAAAIEAAAAABAAAAAACAAAAAAQAEAFAgIAAAAAE=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Updatable\Updatable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GameObjectEntryCommand">
+    <Position X="3.75" Y="4.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABgAAAAAAAAQAAAAAAAAAAAAAAAAAAAAgAAAAAAQ=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Lifecycle\GameObjectEntryCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GameObjectExitCommand">
+    <Position X="6.75" Y="4.5" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAAAAAQAAAAAAAAAAAAABAAAIAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\Lifecycle\GameObjectExitCommand.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CommandBase" Collapsed="true">
+    <Position X="5.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAQAAAAAAAAAAAgAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\Scene\Commands\CommandBase.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="RegistrationState">
+    <Position X="10.5" Y="3.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAQAABAAAAAQAAAAIAAAAAAAA=</HashCode>
+      <FileName>TitanEngine Files\GameObject\RegistrationState.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

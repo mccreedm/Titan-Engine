@@ -1,0 +1,1231 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="TitanEngine Files\Scene\SceneManager.cpp">
+      <Filter>Application\Engine Code\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\GameObject.cpp">
+      <Filter>Application\Engine Code\Game Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Scene\Commands\SceneRegistrationBroker.cpp">
+      <Filter>Application\Engine Code\Scene\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Lifecycle\GameObjectEntryCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Lifecycle</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Lifecycle\GameObjectExitCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Lifecycle</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Scene\SceneChangeStrategy.cpp">
+      <Filter>Application\Engine Code\Scene\SceneChange</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Scene\SceneChangeNullStrategy.cpp">
+      <Filter>Application\Engine Code\Scene\SceneChange</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionTestSelfCommand.cpp">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionTestPairCommand.cpp">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\CollidableGroup.cpp">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionRegistrationCommand.cpp">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionDeregistrationCommand.cpp">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Collidable.cpp">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Scene\Scene.cpp">
+      <Filter>Application\Engine Code\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Scene\SceneAttorney.cpp">
+      <Filter>Application\Engine Code\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\CollisionManager.cpp">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\CodeDemoScene\Enemy.cpp">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\CodeDemoScene\Frigate.cpp">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\CodeDemoScene\SceneDemo.cpp">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\CodeDemoScene\SceneSwitch.cpp">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\CodeDemoScene\WorldPlane.cpp">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\CodeDemoScene\House.cpp">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Tank.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\BattleFloor.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Cube.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\UFO.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\SwapScene.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameStartEnd\GameInitialize.cpp">
+      <Filter>Application\Engine Code\GameStartEnd</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameStartEnd\GameEnd.cpp">
+      <Filter>Application\Engine Code\GameStartEnd</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\Visualizer.cpp">
+      <Filter>Application\Engine Code\Collision\Visualizer</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\VisualizerPool.cpp">
+      <Filter>Application\Engine Code\Collision\Visualizer</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\Colors.cpp">
+      <Filter>Application\Engine Code\Collision\Visualizer</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Bullet\BulletPool.cpp">
+      <Filter>Application\User Code\DemoGame\Bullet</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Bullet\Bullet.cpp">
+      <Filter>Application\User Code\DemoGame\Bullet</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\HUD\HUD.cpp">
+      <Filter>Application\User Code\DemoGame\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\SkullEnemy\SkullEnemy.cpp">
+      <Filter>Application\User Code\DemoGame\SkullEnemy</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\main.cpp">
+      <Filter>Application\Engine Code</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Titan.cpp">
+      <Filter>Application\Engine Code</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\DebugTools\ScreenLog.cpp">
+      <Filter>Application\Engine Code\DebugTools</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Diamond\Diamond.cpp">
+      <Filter>Application\User Code\DemoGame\Diamond</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Camera\CameraManager.cpp">
+      <Filter>Application\Engine Code\Asset Managers\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Images\ImageManager.cpp">
+      <Filter>Application\Engine Code\Asset Managers\Images</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Model\ModelManager.cpp">
+      <Filter>Application\Engine Code\Asset Managers\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Shaders\ShaderManager.cpp">
+      <Filter>Application\Engine Code\Asset Managers\Shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Textures\TextureManager.cpp">
+      <Filter>Application\Engine Code\Asset Managers\Textures</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Sprites\SpriteFont\SpriteFont.cpp">
+      <Filter>Application\Engine Code\Sprites\SpriteFont</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Sprites\SpriteFont\SpriteFontManager.cpp">
+      <Filter>Application\Engine Code\Sprites\SpriteFont</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Sprites\SpriteString\SpriteString.cpp">
+      <Filter>Application\Engine Code\Sprites\SpriteString</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Sprites\TitanSprite.cpp">
+      <Filter>Application\Engine Code\Sprites</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Drawable\Drawable.cpp">
+      <Filter>Application\Engine Code\Game Objects\Drawable</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Drawable\DrawableManager.cpp">
+      <Filter>Application\Engine Code\Game Objects\Drawable</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Drawable\Commands\DrawDeregistrationCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Drawable\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Drawable\Commands\DrawRegistrationCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Drawable\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Alarmable\Alarmable.cpp">
+      <Filter>Application\Engine Code\Game Objects\Alarmable</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Alarmable\AlarmableManager.cpp">
+      <Filter>Application\Engine Code\Game Objects\Alarmable</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Alarmable\Commands\AlarmDeregistrationCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Alarmable\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Alarmable\Commands\AlarmRegistrationCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Alarmable\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Commands\InputDeregistrationCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Inputable\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Commands\InputRegistrationCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Inputable\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Inputable.cpp">
+      <Filter>Application\Engine Code\Game Objects\Inputable</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Updatable\Commands\UpdateDeregistrationCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Updatable\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Updatable\Commands\UpdateRegistrationCommand.cpp">
+      <Filter>Application\Engine Code\Game Objects\Updatable\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Updatable\Updatable.cpp">
+      <Filter>Application\Engine Code\Game Objects\Updatable</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Updatable\UpdatableManager.cpp">
+      <Filter>Application\Engine Code\Game Objects\Updatable</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Managers\KeyboardEventManager.cpp">
+      <Filter>Application\Engine Code\Game Objects\Inputable\Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\GameObject\Inputable\Managers\SingleKeyEventManager.cpp">
+      <Filter>Application\Engine Code\Game Objects\Inputable\Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Time\TimeManager.cpp">
+      <Filter>Application\Engine Code\Asset Managers\Time</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Time\FreezeFrame\FreezeTime.cpp">
+      <Filter>Application\Engine Code\Asset Managers\Time\FreezeFrame</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\LifeBeacon.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\DemoGame.cpp">
+      <Filter>Application\User Code\DemoGame\Levels</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Level2OG.cpp">
+      <Filter>Application\User Code\DemoGame\Levels</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Crusher.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\SkullEnemy\SkullManager.cpp">
+      <Filter>Application\User Code\DemoGame\SkullEnemy</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeAABB.cpp">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBSphere.cpp">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Audio Library\AudioManager.cpp">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeOBB.cpp">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Audio Library\Audio.cpp">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\PowerUp\PowerUpBase.cpp">
+      <Filter>Application\User Code\DemoGame\PowerUp</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\PowerUp\FirePowerUp.cpp">
+      <Filter>Application\User Code\DemoGame\PowerUp</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\PowerUp\ElectricPowerUp.cpp">
+      <Filter>Application\User Code\DemoGame\PowerUp</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Terrain\Terrain.cpp">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Terrain\GrassTerrain.cpp">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Week3DemoScene.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Terrain\NormalTerrain.cpp">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Audio Library\Music.cpp">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Audio Library\SoundEffect.cpp">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Terrain\LavaTerrain.cpp">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\Terrain\IceTerrain.cpp">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\TerrainClass\TerrainClass.cpp">
+      <Filter>Application\Engine Code\TerrainClass</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\TerrainClass\TerrainObjectManager.cpp">
+      <Filter>Application\Engine Code\TerrainClass</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Commands\CollisionTestTerrainCommand.cpp">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\TerrainClass\RectArea\TerrainRectangleArea.cpp">
+      <Filter>Application\Engine Code\TerrainClass\RectArea</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\TerrainClass\RectArea\TRAIterator.cpp">
+      <Filter>Application\Engine Code\TerrainClass\RectArea</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\IceBlock.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\Level1\Level1.cpp">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\Level1\Level2.cpp">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandAABB.cpp">
+      <Filter>Application\Engine Code\Collision\Visualizer\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandBSphere.cpp">
+      <Filter>Application\Engine Code\Collision\Visualizer\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandOBB.cpp">
+      <Filter>Application\Engine Code\Collision\Visualizer\Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Math\PWMathTools.cpp">
+      <Filter>Application\Engine Code\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\Level1\SplashScreen.cpp">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\Level1\SplashHud.cpp">
+      <Filter>Application\User Code\Level1\SplashHUD</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\Level1\EndHUD.cpp">
+      <Filter>Application\User Code\Level1\SplashHUD</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\Level1\EndScreen.cpp">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\Level1\WinScreen.cpp">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\Level1\DogEnemy.cpp">
+      <Filter>Application\User Code\Level1\DogEnemy</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\Level1\EnemyManager.cpp">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Camera\CamChecker.cpp">
+      <Filter>Application\Engine Code\Asset Managers\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\Asset Managers\Camera\GodCamController.cpp">
+      <Filter>Application\Engine Code\Asset Managers\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="User Code\DemoGame\AudioDemoScene.cpp">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllResources.cpp">
+      <Filter>Application\Engine Code\Resources</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllShaders.cpp">
+      <Filter>Application\Engine Code\Resources</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllTextures.cpp">
+      <Filter>Application\Engine Code\Resources</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllModels.cpp">
+      <Filter>Application\Engine Code\Resources</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanEngine Files\EngineResources\LoadAllSprites.cpp">
+      <Filter>Application\Engine Code\Resources</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="_Libs">
+      <UniqueIdentifier>{1392bc0c-ded2-42a7-9ec1-333be4dadedd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application">
+      <UniqueIdentifier>{aef3393e-06a5-4f08-bf4a-3b6be12d1e04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\GLFW">
+      <UniqueIdentifier>{d22a518f-dd11-48ea-8247-bd82c5928233}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\GLFW\include">
+      <UniqueIdentifier>{f1613e77-99f1-482b-bccf-12b6784f3aa0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\GLFW\lib">
+      <UniqueIdentifier>{c350b52d-8efa-4eca-a258-d57d45c43245}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\SB6">
+      <UniqueIdentifier>{189a2178-2765-49df-b052-8eca24a60d61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\SB6\lib">
+      <UniqueIdentifier>{841af908-0674-4949-8aa0-292e3e84a88b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\SB6\include">
+      <UniqueIdentifier>{d2f5d78b-d9cf-4bd9-bd4e-df7522de593c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\File">
+      <UniqueIdentifier>{fb44cdb2-f236-4b3b-833e-e9e2c3af59cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\File\lib">
+      <UniqueIdentifier>{23abe339-ce80-4523-b0f0-23747e3f512f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\File\include">
+      <UniqueIdentifier>{323b20aa-e08c-4260-84b1-1e85121a9e17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\Math">
+      <UniqueIdentifier>{9fcc2c9b-3e4f-4ab2-a0c5-3099cdf90300}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\Math\lib">
+      <UniqueIdentifier>{ea7cbe8f-1aeb-4ad2-bd4e-fa300408bd5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\Math\include">
+      <UniqueIdentifier>{5d126765-1977-4213-89fb-e004f6468da5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\AzulCore">
+      <UniqueIdentifier>{d3f91089-c7e6-474d-8376-afd372d35a8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\AzulCore\lib">
+      <UniqueIdentifier>{8a854cfc-9294-4797-b476-0b2feacdd62f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Libs\AzulCore\include">
+      <UniqueIdentifier>{60eabb98-a714-4df4-8fa1-3fb92ea55bd6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code">
+      <UniqueIdentifier>{558c49e9-1dc7-4a6e-be52-4bd52c38942c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\MemTracker">
+      <UniqueIdentifier>{8b38cd52-e4db-4f0d-b146-37fdbeadfe5d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Asset Managers">
+      <UniqueIdentifier>{27422ef7-56f8-4a5a-92ad-a9c0e09b1a3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code">
+      <UniqueIdentifier>{d55814a1-31df-4726-a19a-ae5b23216eae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects">
+      <UniqueIdentifier>{75a12756-7f85-4db4-9a17-cda5f59fbeab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Asset Managers\Camera">
+      <UniqueIdentifier>{996feb56-9f06-457a-bac7-58fd4387037d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Asset Managers\Shaders">
+      <UniqueIdentifier>{34d73261-d09f-4e00-92aa-7565fcafb3f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Asset Managers\Models">
+      <UniqueIdentifier>{edad699b-d305-41d3-ba54-4f3ceab00548}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Asset Managers\Textures">
+      <UniqueIdentifier>{079ef328-e745-443d-ab6b-e0fd2351445d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Scene">
+      <UniqueIdentifier>{3fecde34-bb2b-42f2-92df-739b1c57d386}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Scene\Commands">
+      <UniqueIdentifier>{502d1f1f-d0f0-4e6e-8fdb-6a24f870f052}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Asset Managers\Time">
+      <UniqueIdentifier>{934c158b-60cc-4b14-8678-8181315c36cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Lifecycle">
+      <UniqueIdentifier>{483ee3e7-9184-4676-8fba-9d4e16c2c5ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Scene\SceneChange">
+      <UniqueIdentifier>{2fbd8575-2eb6-49a4-8410-f657bd376ef8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Collision">
+      <UniqueIdentifier>{b2a1e84d-3441-471e-9102-76eb3098a43c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Collision\Commands">
+      <UniqueIdentifier>{4f940bb2-568b-4811-be6f-44104fd5b434}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\CodeDemo">
+      <UniqueIdentifier>{dcbde7bc-9a3b-4314-895a-87b9748a9146}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\DemoGame">
+      <UniqueIdentifier>{3099f6d7-b1cf-43bc-89fc-5eca9a2815fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Resources">
+      <UniqueIdentifier>{2244fee7-28c4-4ce9-bebd-0885f0e25451}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\GameStartEnd">
+      <UniqueIdentifier>{b0c380fc-e0ad-4cee-8754-7ae30b0090b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Collision\Visualizer">
+      <UniqueIdentifier>{aeaeeadd-ec94-4509-86d3-a8e09911e5f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\DemoGame\Bullet">
+      <UniqueIdentifier>{a540aa42-8c03-4bf7-b94a-9b1dc0f0059b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Sprites">
+      <UniqueIdentifier>{02ff41e0-3dd5-4bb0-928a-30a973c70025}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Asset Managers\Images">
+      <UniqueIdentifier>{852fd575-5fd9-4f67-834d-b2ba6a53a265}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\DemoGame\HUD">
+      <UniqueIdentifier>{62f75519-6996-4ad0-8a9b-cec609b5afbd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Documentation">
+      <UniqueIdentifier>{ec3ca6eb-c72d-4288-a751-d1bb2247bf34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\DemoGame\SkullEnemy">
+      <UniqueIdentifier>{a71d3a7e-3cb4-42c2-96a4-6d7597304700}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Sprites\SpriteFont">
+      <UniqueIdentifier>{cebcd03a-b1fc-45aa-8ed7-5c21a41ad889}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Sprites\SpriteString">
+      <UniqueIdentifier>{6bc66852-b78f-472e-8f03-82102ecf4b5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\DebugTools">
+      <UniqueIdentifier>{3eee0285-88cd-4349-92d5-3a81d3096376}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\DemoGame\Diamond">
+      <UniqueIdentifier>{a6d7228d-161f-409a-aacd-3c03507bbcf9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Drawable">
+      <UniqueIdentifier>{64e739e2-57a5-4e6f-a337-f78043d98176}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Alarmable">
+      <UniqueIdentifier>{366cb4f7-b80b-42df-b0d2-cf6e20ca2ff8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Updatable">
+      <UniqueIdentifier>{a5caf8b6-d87e-4e02-adc8-36420296f217}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Inputable">
+      <UniqueIdentifier>{3101f611-406e-456f-8ada-119ec37f0613}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Drawable\Commands">
+      <UniqueIdentifier>{d8ff6d2d-fdc9-4685-8681-22bb3f4d1d0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Alarmable\Commands">
+      <UniqueIdentifier>{dfc36f6f-1883-4fcf-b049-91120e4fe74d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Inputable\Commands">
+      <UniqueIdentifier>{0bc15626-c7d7-42fa-bfac-2576a3940d9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Updatable\Commands">
+      <UniqueIdentifier>{3d0adc3c-ebbe-4efe-944b-d8cf66c2ebe2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Game Objects\Inputable\Managers">
+      <UniqueIdentifier>{f06f0b9a-d102-4166-8189-4018365fa853}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Asset Managers\Time\FreezeFrame">
+      <UniqueIdentifier>{2e5523f6-1c65-460e-95ae-11a20452e366}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\DemoGame\Levels">
+      <UniqueIdentifier>{f949294c-ac64-46c3-8b46-596e67389041}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Collision\CollisionVolume">
+      <UniqueIdentifier>{5268cae0-9582-48ef-8dd5-0afcfa12b642}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Audio Library">
+      <UniqueIdentifier>{9e47b5ed-1685-4e41-abcb-5ae7455f51dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\DemoGame\Terrain">
+      <UniqueIdentifier>{2463d236-f91e-4a63-882e-ee8c1effd9cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\TerrainClass">
+      <UniqueIdentifier>{3f73caa0-118d-4505-a4a4-40684606b0d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\TerrainClass\RectArea">
+      <UniqueIdentifier>{915372e9-9c15-4c35-a9bb-f1f9d3f9c7e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\Level1">
+      <UniqueIdentifier>{41a647ad-0aa6-49f9-a8aa-74ff4edb894a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Collision\Visualizer\Commands">
+      <UniqueIdentifier>{8a932b53-4b15-46cd-b907-f99c3da4ffdb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Engine Code\Math">
+      <UniqueIdentifier>{b3edf83f-f144-4360-9507-53fa33fe22dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\Level1\SplashHUD">
+      <UniqueIdentifier>{994adff6-1cdf-4f90-a4a2-9446e53c1355}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\Level1\DogEnemy">
+      <UniqueIdentifier>{59936ba9-db56-4e52-b6c6-6ff4c56ea161}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\User Code\DemoGame\PowerUp">
+      <UniqueIdentifier>{f6b19742-41bc-4863-b84e-e7c42db4dcaa}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\dist\GLFW\include\GL\glfw.h">
+      <Filter>_Libs\GLFW\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\arcball.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\object.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\sb6.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\sb6ext.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\sb6ktx.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\sb6mfile.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\shader.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\vmath.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\gl3w.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\glcorearb.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\glext.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\glxext.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\SB6\include\GL\wglext.h">
+      <Filter>_Libs\SB6\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\File\include\File.h">
+      <Filter>_Libs\File\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Align16.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Constants.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Enum.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\MathEngine.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Matrix.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Util.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Vect.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\AzulCore.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\AzulFileHdr.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\AzulHelper.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Camera.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\DebugOut.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Engine.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GpuVertTypes.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorByPosition.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorNoTexture.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_ColorNoTextureLight.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_Sprite.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_SpriteBox.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_TextureFlat.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_TextureLight.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_WireframeAutoColor.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\GraphicsObject_WireframeConstantColor.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Image.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Keyboard.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\LibrarySetup.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Model.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Mouse.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Rect.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\ShaderObject.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\Texture.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\TextureTGA.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\MathApp.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\Quat.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\QuatApp.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\Math\include\VectApp.h">
+      <Filter>_Libs\Math\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\dist\AzulCore\include\ModelTools.h">
+      <Filter>_Libs\AzulCore\include</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\SceneManager.h">
+      <Filter>Application\Engine Code\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\GameObject.h">
+      <Filter>Application\Engine Code\Game Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\Commands\CommandBase.h">
+      <Filter>Application\Engine Code\Scene\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\Commands\SceneRegistrationBroker.h">
+      <Filter>Application\Engine Code\Scene\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\RegistrationState.h">
+      <Filter>Application\Engine Code\Game Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Lifecycle\GameObjectEntryCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Lifecycle</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Lifecycle\GameObjectExitCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Lifecycle</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\GameObjectAttorney.h">
+      <Filter>Application\Engine Code\Game Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\SceneChangeNullStrategy.h">
+      <Filter>Application\Engine Code\Scene\SceneChange</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\SceneChangeStrategy.h">
+      <Filter>Application\Engine Code\Scene\SceneChange</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\SceneNull.h">
+      <Filter>Application\Engine Code\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\SceneChangeBase.h">
+      <Filter>Application\Engine Code\Scene\SceneChange</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionTestCommandBase.h">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionTestSelfCommand.h">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionTestPairCommand.h">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollidableGroup.h">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionRegistrationCommand.h">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionDeregistrationCommand.h">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollisionDispatchBase.h">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollisionDispatch.h">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollidableAttorney.h">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Collidable.h">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\SceneAttorney.h">
+      <Filter>Application\Engine Code\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\Scene.h">
+      <Filter>Application\Engine Code\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollisionManager.h">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\CodeDemoScene\Enemy.h">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\CodeDemoScene\Frigate.h">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\CodeDemoScene\SceneDemo.h">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\CodeDemoScene\SceneSwitch.h">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\CodeDemoScene\WorldPlane.h">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\CodeDemoScene\House.h">
+      <Filter>Application\User Code\CodeDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Tank.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\BattleFloor.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Cube.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\UFO.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\SwapScene.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\Visualizer.h">
+      <Filter>Application\Engine Code\Collision\Visualizer</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\VisualizerPool.h">
+      <Filter>Application\Engine Code\Collision\Visualizer</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\Colors.h">
+      <Filter>Application\Engine Code\Collision\Visualizer</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Bullet\BulletPool.h">
+      <Filter>Application\User Code\DemoGame\Bullet</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Bullet\Bullet.h">
+      <Filter>Application\User Code\DemoGame\Bullet</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\HUD\HUD.h">
+      <Filter>Application\User Code\DemoGame\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="MemTracker\Framework.h">
+      <Filter>Application\Engine Code\MemTracker</Filter>
+    </ClInclude>
+    <ClInclude Include="MemTracker\ProjectSettings.h">
+      <Filter>Application\Engine Code\MemTracker</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\DemoTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\SkullEnemy\SkullEnemy.h">
+      <Filter>Application\User Code\DemoGame\SkullEnemy</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Titan.h">
+      <Filter>Application\Engine Code</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\DebugTools\ScreenLog.h">
+      <Filter>Application\Engine Code\DebugTools</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Diamond\Diamond.h">
+      <Filter>Application\User Code\DemoGame\Diamond</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Camera\CameraManager.h">
+      <Filter>Application\Engine Code\Asset Managers\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Images\ImageManager.h">
+      <Filter>Application\Engine Code\Asset Managers\Images</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Model\ModelManager.h">
+      <Filter>Application\Engine Code\Asset Managers\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Shaders\ShaderManager.h">
+      <Filter>Application\Engine Code\Asset Managers\Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Textures\TextureManager.h">
+      <Filter>Application\Engine Code\Asset Managers\Textures</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Sprites\SpriteFont\SpriteFont.h">
+      <Filter>Application\Engine Code\Sprites\SpriteFont</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Sprites\SpriteFont\SpriteFontManager.h">
+      <Filter>Application\Engine Code\Sprites\SpriteFont</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Sprites\SpriteString\SpriteString.h">
+      <Filter>Application\Engine Code\Sprites\SpriteString</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Sprites\TitanSprite.h">
+      <Filter>Application\Engine Code\Sprites</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\Drawable.h">
+      <Filter>Application\Engine Code\Game Objects\Drawable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\DrawableAttorney.h">
+      <Filter>Application\Engine Code\Game Objects\Drawable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\DrawableManager.h">
+      <Filter>Application\Engine Code\Game Objects\Drawable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\Commands\DrawDeregistrationCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Drawable\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Drawable\Commands\DrawRegistrationCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Drawable\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\Alarmable.h">
+      <Filter>Application\Engine Code\Game Objects\Alarmable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\AlarmableAttorney.h">
+      <Filter>Application\Engine Code\Game Objects\Alarmable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\AlarmableManager.h">
+      <Filter>Application\Engine Code\Game Objects\Alarmable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\Commands\AlarmDeregistrationCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Alarmable\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Alarmable\Commands\AlarmRegistrationCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Alarmable\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Commands\InputDeregistrationCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Inputable\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Commands\InputRegistrationCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Inputable\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\KeyEvents.h">
+      <Filter>Application\Engine Code\Game Objects\Inputable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Inputable.h">
+      <Filter>Application\Engine Code\Game Objects\Inputable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\InputableAttorney.h">
+      <Filter>Application\Engine Code\Game Objects\Inputable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\Commands\UpdateDeregistrationCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Updatable\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\Commands\UpdateRegistrationCommand.h">
+      <Filter>Application\Engine Code\Game Objects\Updatable\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\Updatable.h">
+      <Filter>Application\Engine Code\Game Objects\Updatable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\UpdatableAttorney.h">
+      <Filter>Application\Engine Code\Game Objects\Updatable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Updatable\UpdatableManager.h">
+      <Filter>Application\Engine Code\Game Objects\Updatable</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Managers\KeyboardEventManager.h">
+      <Filter>Application\Engine Code\Game Objects\Inputable\Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\GameObject\Inputable\Managers\SingleKeyEventManager.h">
+      <Filter>Application\Engine Code\Game Objects\Inputable\Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Time\TimeAttorney.h">
+      <Filter>Application\Engine Code\Asset Managers\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Time\TimeManager.h">
+      <Filter>Application\Engine Code\Asset Managers\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Time\FreezeFrame\FreezeTime.h">
+      <Filter>Application\Engine Code\Asset Managers\Time\FreezeFrame</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\SceneTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\UpdatableDrawableTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\StartHere.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\AlarmTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\InputKeyboardTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\ShaderModelTextureTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\ImagesAndSpritesTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\TimeTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\VisualizerTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\ColorsTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\MainEngineTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\GOLifeCycleTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\CollisionTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\LifeBeacon.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\DemoGame.h">
+      <Filter>Application\User Code\DemoGame\Levels</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Level2OG.h">
+      <Filter>Application\User Code\DemoGame\Levels</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Crusher.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\DebugTools\ScreenLogAttorney.h">
+      <Filter>Application\Engine Code\DebugTools</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\VisualizerAttorney.h">
+      <Filter>Application\Engine Code\Collision\Visualizer</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Scene\SceneManagerAttorney.h">
+      <Filter>Application\Engine Code\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\SkullEnemy\SkullManager.h">
+      <Filter>Application\User Code\DemoGame\SkullEnemy</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolume.h">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeAABB.h">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBSphere.h">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Audio Library\miniaudio.h">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Audio Library\AudioManager.h">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeOBB.h">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\CollisionVolume\CollisionVolumeBoundingBoxBase.h">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Audio Library\Audio.h">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Audio Library\AudioAttorney.h">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\PowerUp\PowerUpBase.h">
+      <Filter>Application\User Code\DemoGame\PowerUp</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\PowerUp\FirePowerUp.h">
+      <Filter>Application\User Code\DemoGame\PowerUp</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\PowerUp\ElectricPowerUp.h">
+      <Filter>Application\User Code\DemoGame\PowerUp</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Terrain\Terrain.h">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Terrain\GrassTerrain.h">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Week3DemoScene.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Terrain\NormalTerrain.h">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Audio Library\Music.h">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Audio Library\SoundEffect.h">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Terrain\LavaTerrain.h">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\Terrain\IceTerrain.h">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\TerrainClass\TerrainClass.h">
+      <Filter>Application\Engine Code\TerrainClass</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\TerrainClass\TerrainObjectManager.h">
+      <Filter>Application\Engine Code\TerrainClass</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Commands\CollisionTestTerrainCommand.h">
+      <Filter>Application\Engine Code\Collision\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\TerrainClass\RectArea\TerrainRectangleArea.h">
+      <Filter>Application\Engine Code\TerrainClass\RectArea</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\TerrainClass\RectArea\TRAIterator.h">
+      <Filter>Application\Engine Code\TerrainClass\RectArea</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\IceBlock.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\Level1\Level1.h">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\Level1\Level2.h">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerBaseCommand.h">
+      <Filter>Application\Engine Code\Collision\Visualizer\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandAABB.h">
+      <Filter>Application\Engine Code\Collision\Visualizer\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandBSphere.h">
+      <Filter>Application\Engine Code\Collision\Visualizer\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Collision\Visualizer\CollisionVisualizerCommandOBB.h">
+      <Filter>Application\Engine Code\Collision\Visualizer\Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Math\PWMathTools.h">
+      <Filter>Application\Engine Code\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Documentation\AudioTutorial.h">
+      <Filter>Application\Engine Code\Documentation</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\Level1\SplashScreen.h">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\Level1\SplashHud.h">
+      <Filter>Application\User Code\Level1\SplashHUD</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\Level1\EndHUD.h">
+      <Filter>Application\User Code\Level1\SplashHUD</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\Level1\EndScreen.h">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\Level1\WinScreen.h">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\Level1\DogEnemy.h">
+      <Filter>Application\User Code\Level1\DogEnemy</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\Level1\EnemyManager.h">
+      <Filter>Application\User Code\Level1</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Camera\CamChecker.h">
+      <Filter>Application\Engine Code\Asset Managers\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanEngine Files\Asset Managers\Camera\GodCamController.h">
+      <Filter>Application\Engine Code\Asset Managers\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="User Code\DemoGame\AudioDemoScene.h">
+      <Filter>Application\User Code\DemoGame</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\dist\GLFW\lib\GLFW_Debug.lib">
+      <Filter>_Libs\GLFW\lib</Filter>
+    </Library>
+    <Library Include="..\dist\SB6\lib\sb6_Debug.lib">
+      <Filter>_Libs\SB6\lib</Filter>
+    </Library>
+    <Library Include="..\dist\File\lib\File_Debug.lib">
+      <Filter>_Libs\File\lib</Filter>
+    </Library>
+    <Library Include="..\dist\Math\lib\MathEngine_Debug.lib">
+      <Filter>_Libs\Math\lib</Filter>
+    </Library>
+    <Library Include="..\dist\AzulCore\lib\AzulCore_Debug.lib">
+      <Filter>_Libs\AzulCore\lib</Filter>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="TitanEngine Files\GameObject\GameObjectClassDiagram.cd">
+      <Filter>Application\Engine Code\Game Objects</Filter>
+    </None>
+    <None Include="TitanEngine Files\GameObject\Updatable\UpdatableClassDiagram.cd">
+      <Filter>Application\Engine Code\Game Objects\Updatable</Filter>
+    </None>
+    <None Include="TitanEngine Files\GameObject\Drawable\DrawableClassDiagram.cd">
+      <Filter>Application\Engine Code\Game Objects\Drawable</Filter>
+    </None>
+    <None Include="TitanEngine Files\GameObject\Inputable\InputableClassDiagram.cd">
+      <Filter>Application\Engine Code\Game Objects\Inputable</Filter>
+    </None>
+    <None Include="TitanEngine Files\GameObject\Alarmable\AlarmableClassDiagram.cd">
+      <Filter>Application\Engine Code\Game Objects\Alarmable</Filter>
+    </None>
+    <None Include="TitanEngine Files\Sprites\SpritesClassDiagram.cd">
+      <Filter>Application\Engine Code\Sprites</Filter>
+    </None>
+    <None Include="TitanEngine Files\Audio Library\AudioSystem.cd">
+      <Filter>Application\Engine Code\Audio Library</Filter>
+    </None>
+    <None Include="User Code\DemoGame\PowerUp\PowerUpClassDiagram.cd">
+      <Filter>Application\User Code\DemoGame\PowerUp</Filter>
+    </None>
+    <None Include="User Code\DemoGame\Terrain\TerrainClassDiagram.cd">
+      <Filter>Application\User Code\DemoGame\Terrain</Filter>
+    </None>
+    <None Include="TitanEngine Files\Collision\CollisionVolume\OBBClassDiagram.cd">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </None>
+    <None Include="TitanEngine Files\Collision\CollisionClassDiagram.cd">
+      <Filter>Application\Engine Code\Collision</Filter>
+    </None>
+    <None Include="TitanEngine Files\Collision\CollisionVolume\AABBClassDiagram.cd">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </None>
+    <None Include="TitanEngine Files\Collision\CollisionVolume\BSphereClassDiagram.cd">
+      <Filter>Application\Engine Code\Collision\CollisionVolume</Filter>
+    </None>
+    <None Include="TitanEngine Files\TerrainClass\TerrainClassDiagram.cd">
+      <Filter>Application\Engine Code\TerrainClass</Filter>
+    </None>
+  </ItemGroup>
+</Project>
